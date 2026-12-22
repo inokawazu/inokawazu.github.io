@@ -1,0 +1,23 @@
+{{ define "main" }}
+<article>
+  {{ partial "crumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{ partial "meta.html" . }}
+  {{ if .Fragments.Headings }}<details class="toc"><summary>Table of Contents</summary>{{ .TableOfContents }}</details>{{ end }}
+  <div class="prose">{{ .Content }}</div>
+  <ul class="tags">{{ range .GetTerms "tags" }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}</ul>
+  <nav class="pager" aria-label="Adjacent posts">
+    {{ with .NextInSection }}<a href="{{ .RelPermalink }}">« Prev<br>{{ .Title }}</a>{{ end }}
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">Next »<br>{{ .Title }}</a>{{ end }}
+  </nav>
+  <nav class="share" aria-label="Share post">Share:
+    <a href="https://x.com/intent/tweet?url={{ .Permalink }}&amp;text={{ .Title }}">X</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ .Permalink }}">LinkedIn</a>
+    <a href="https://reddit.com/submit?url={{ .Permalink }}&amp;title={{ .Title }}">Reddit</a>
+    <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink }}">Facebook</a>
+    <a href="https://api.whatsapp.com/send?text={{ .Permalink }}">WhatsApp</a>
+    <a href="https://t.me/share/url?url={{ .Permalink }}&amp;text={{ .Title }}">Telegram</a>
+    <a href="https://news.ycombinator.com/submitlink?u={{ .Permalink }}&amp;t={{ .Title }}">Hacker News</a>
+  </nav>
+</article>
+{{ end }}

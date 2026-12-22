@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
+  <link rel="stylesheet" href="{{ (resources.Get "site.css" | minify | fingerprint).RelPermalink }}">
+  <script src="{{ (resources.Get "site.js" | fingerprint).RelPermalink }}"></script>
+  {{ if .Params.math }}
+  <link rel="stylesheet" href="{{ "vendor/katex/katex.min.css" | relURL }}">
+  <script defer src="{{ "vendor/katex/katex.min.js" | relURL }}"></script>
+  <script defer src="{{ "vendor/katex/contrib/auto-render.min.js" | relURL }}"></script>
+  <script defer src="{{ (resources.Get "math.js" | fingerprint).RelPermalink }}"></script>
+  {{ end }}
+</head>
+<body class="{{ if not .IsPage }}listing{{ end }}">
+  <header class="site-header"><nav aria-label="Main navigation">
+    <a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+    <button id="theme" type="button" aria-label="Switch color theme"><span class="moon">☾</span><span class="sun">☀</span></button>
+    {{ with site.GetPage "/search" }}<a class="search-link" href="{{ .RelPermalink }}">Search</a>{{ end }}
+  </nav></header>
+  <main>{{ block "main" . }}{{ end }}</main>
+  <footer class="site-footer">© {{ now.Year }} <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a> · Powered by Hugo</footer>
+</body>
+</html>

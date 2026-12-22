@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="profile">
+  {{ with site.Params.profileMode }}
+  <img src="{{ .imageUrl | relURL }}" alt="{{ .imageTitle }}" width="{{ .imageWidth }}" height="{{ .imageHeight }}">
+  <h1>{{ .title }}</h1>
+  <p>{{ .subtitle | markdownify }}</p>
+  {{ end }}
+  <div class="social">
+    {{ range site.Params.socialIcons }}
+    <a href="{{ .url }}" aria-label="{{ .name }}" title="{{ .name }}">{{ with resources.Get (printf "icons/%s.svg" (lower .name)) }}{{ .Content | safeHTML }}{{ end }}</a>
+    {{ end }}
+  </div>
+  <div class="buttons">
+    {{ range site.Params.profileMode.buttons }}<a href="{{ strings.TrimPrefix "/" .url | relURL }}">{{ .name }}</a>{{ end }}
+  </div>
+</section>
+{{ end }}

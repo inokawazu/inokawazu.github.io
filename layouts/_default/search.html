@@ -1,0 +1,7 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<input id="search" type="search" aria-label="Search posts" placeholder="{{ .Params.placeholder }}" data-index="{{ (site.Home.OutputFormats.Get "json").RelPermalink }}">
+<p id="search-status" role="status"></p>
+<ul id="results"></ul>
+<script defer src="{{ (resources.Get "search.js" | fingerprint).RelPermalink }}"></script>
+{{ end }}

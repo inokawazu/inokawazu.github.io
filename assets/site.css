@@ -1,0 +1,105 @@
+:root {
+  color-scheme: light;
+  --page: #fff;
+  --listing: #f5f5f5;
+  --card: #fff;
+  --text: #1e1e1e;
+  --muted: #666;
+  --button: #d6d6d6;
+  --edge: #eee;
+  --gap: 24px;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #1d1e20;
+  --listing: #1d1e20;
+  --card: #2e2e33;
+  --text: #dadadb;
+  --muted: #aaa;
+  --button: #414244;
+  --edge: #38383e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.listing { background: var(--listing); }
+a { color: inherit; }
+nav a, .profile a, .tags a, .card a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, input { font: inherit; color: inherit; }
+button, summary { cursor: pointer; }
+.site-header nav {
+  max-width: calc(1024px + 2 * var(--gap));
+  margin: auto;
+  padding: 0 var(--gap);
+  height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand { font-size: 24px; font-weight: 700; }
+#theme { background: none; border: 0; font-size: 23px; }
+.sun, [data-theme="dark"] .moon { display: none; }
+[data-theme="dark"] .sun { display: inline; }
+.search-link { margin-left: auto; font-size: 16px; }
+main { max-width: calc(720px + 2 * var(--gap)); margin: auto; padding: var(--gap); min-height: calc(100vh - 120px); }
+.site-footer { min-height: 60px; padding: 18px; text-align: center; color: var(--muted); font-size: 13px; }
+h1, h2, h3, h4 { line-height: 1.25; }
+h1 { font-size: 40px; margin: 8px 0 16px; }
+.profile {
+  min-height: calc(100vh - 120px - 2 * var(--gap));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+.profile img { border-radius: 50%; max-width: 100%; object-fit: cover; }
+.profile h1, .profile p { margin: 0; }
+.profile h1 { font-size: 36px; }
+.social, .buttons, .tags, .pager, .share { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.social { gap: 18px; padding: 6px; }
+.social svg { height: 26px; width: auto; display: block; }
+.buttons a, .tags a, .pager a { display: inline-block; background: var(--button); border-radius: 8px; padding: 5px 14px; }
+.buttons { justify-content: center; }
+.card {
+  position: relative;
+  padding: var(--gap);
+  margin: var(--gap) 0;
+  background: var(--card);
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+}
+.card h2 { margin: 0; font-size: 24px; }
+.card h2 a::after { content: ""; position: absolute; inset: 0; }
+.card p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; color: var(--muted); font-size: 14px; margin: 8px 0; }
+.meta, .share { font-size: 14px; color: var(--muted); }
+.crumbs, .pager, .tags { font-size: 16px; }
+.crumbs { margin-top: 16px; }
+.toc { border: 1px solid var(--edge); background: var(--listing); border-radius: 8px; padding: 8px 16px; margin: 24px 0; }
+.toc summary { font-weight: 600; }
+.prose { overflow-wrap: break-word; }
+.prose h1, .prose h2, .prose h3 { margin: 32px 0 16px; }
+.prose h2 { font-size: 32px; }
+.prose img, .prose video { max-width: 100%; height: auto; }
+.prose blockquote { border-left: 3px solid var(--button); padding-left: 16px; margin: 20px 0; }
+.prose pre, .prose table, .prose .katex-display { overflow-x: auto; }
+.prose table { display: block; border-collapse: collapse; }
+.prose td, .prose th { padding: 6px; border-bottom: 1px solid var(--edge); }
+.prose pre { background: #292a2d; color: #eee; padding: 14px; border-radius: 6px; font-size: 14px; }
+.copy { display: block; margin-left: auto; border: 0; border-radius: 4px; }
+.tags { padding: 0; list-style: none; }
+.pager { justify-content: space-between; margin: 24px 0; }
+.share { justify-content: center; }
+#search { width: 100%; border: 2px solid var(--button); border-radius: 8px; padding: 10px; background: var(--card); }
+#results li { margin: 8px 0; }
+@media (max-width: 600px) {
+  :root { --gap: 14px; }
+  h1 { font-size: 32px; }
+  .prose h2 { font-size: 26px; }
+}

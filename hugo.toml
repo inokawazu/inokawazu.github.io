@@ -1,10 +1,13 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
+baseURL = 'https://markuspad.com/'
+locale = 'en-US'
 title = 'Markus Pad'
-theme = 'PaperMod'
 
 [markup.goldmark.renderer]
 unsafe = true
+
+[markup.tableOfContents]
+startLevel = 1
+endLevel = 6
 
 [outputs]
 home = [ "HTML", "RSS", "JSON" ]
@@ -13,17 +16,9 @@ home = [ "HTML", "RSS", "JSON" ]
 tag = 'tags'
 
 [params]
-defaultTheme = "auto"
-ShowReadingTime = true
-ShowToc = true
 author = "Markus A.G. Amano"
-ShowShareButtons = true
-ShowBreadCrumbs = true
-ShowPostNavLinks = true
-ShowCodeCopyButtons = true
 
 [params.profileMode]
-enabled = true
 title = "Markus Pad"
 subtitle = """
 Welcome to my pad.

@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{ partial "crumbs.html" . }}
+<h1>{{ .Title }}</h1>
+{{ if eq .Kind "taxonomy" }}
+<ul class="tags">{{ range .Data.Terms.Alphabetical }}<li><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <sup>{{ .Count }}</sup></a></li>{{ end }}</ul>
+{{ else }}
+{{ $pager := .Paginate .Pages }}
+{{ range $pager.Pages }}
+<article class="card">
+  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <p>{{ .Summary | plainify | htmlUnescape }}</p>
+  {{ partial "meta.html" . }}
+</article>
+{{ end }}
+<nav class="pager" aria-label="Pagination">
+  {{ with $pager.Prev }}<a href="{{ .URL }}">« Previous</a>{{ end }}
+  {{ with $pager.Next }}<a href="{{ .URL }}">Next »</a>{{ end }}
+</nav>
+{{ end }}
+{{ end }}
