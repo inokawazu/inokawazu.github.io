@@ -38,7 +38,7 @@ Let's say the maximum number if states you can contain in a given surface area i
 [ That is ](https://en.wikipedia.org/wiki/Black_hole_thermodynamics#Overview) 
 $S_{BH}/A = k_B/(4\ell^2_P)$
 The number of microstates (which is the number of possible states) is given by 
-$$\Omega = \exp(S_{BH}/k_{B}) = \exp( {1.253×10^{ 80 }/\mathrm m^2 \times A} )\.$$
+$$\Omega = \exp(S_{BH}/k_{B}) = \exp( {1.253×10^{ 80 }/\mathrm m^2 \times A} )$$
 Given that the observable universe has a surface area of $2.43\times54\mathrm m^2$ and so ${\ln\Omega\approx3.04\times10^{134}}$. $\Omega$ is big number. 
 $\ln \Omega$ can be seen as the number of *natural bits*, but we want in terms of bytes.
 So, we just need to change bases to find $\log_{256} \Omega$.

@@ -214,14 +214,14 @@ where:
 $$
 \mathbf b =
 \begin{bmatrix}
-0 \\\\ g
+0 \\ g
 \end{bmatrix},
 $$
 
 $$
 \mathbf A = \frac{k}{\sigma}
 \begin{bmatrix}
-\sin^2\theta & -\sin\theta \cos\theta \\\\
+\sin^2\theta & -\sin\theta \cos\theta \\
 -\sin\theta \cos\theta & \cos^2\theta
 \end{bmatrix}.
 $$
@@ -458,14 +458,14 @@ where
 $$
 \mathbf b =
 \begin{bmatrix}
-0 \\\\ g
+0 \\ g
 \end{bmatrix},
 $$
 
 $$
 \mathbf A = \kappa
 \begin{bmatrix}
--\sin^2\theta & \sin\theta \cos\theta \\\\
+-\sin^2\theta & \sin\theta \cos\theta \\
 \sin\theta \cos\theta & -\cos^2\theta
 \end{bmatrix}.
 $$

@@ -5,6 +5,13 @@ title = 'Markus Pad'
 [markup.goldmark.renderer]
 unsafe = true
 
+[markup.goldmark.extensions.passthrough]
+enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['\begin{equation}', '\end{equation}'], ['\[', '\]'], ['$$', '$$']]
+inline = [['\(', '\)'], ['$', '$']]
+
 [markup.tableOfContents]
 startLevel = 1
 endLevel = 6

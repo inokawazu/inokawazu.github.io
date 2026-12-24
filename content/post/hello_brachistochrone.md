@@ -34,8 +34,8 @@ This gives two differential equations of motion.
 
 \begin{equation}
     \begin{aligned}
-        m \frac{d^2 x}{{dt}^2} &= 0\\\\
-        m \frac{d^2 y}{{dt}^2} &= mg\\\\
+        m \frac{d^2 x}{{dt}^2} &= 0\\
+        m \frac{d^2 y}{{dt}^2} &= mg\\
     \end{aligned}
 \end{equation}
 
@@ -43,8 +43,8 @@ Multiplying the top and bottom equations by $\frac{dx}{dt}$ and $\frac{dy}{dt}$ 
 
 \begin{equation}
     \begin{aligned}
-        m \frac{d^2 x}{{dt}^2}\frac{dx}{dt} &= 0\\\\
-        \left(m \frac{d^2 y}{{dt}^2}\frac{dy}{dt} - mg \frac{dy}{dt}\right) &= 0\\\\
+        m \frac{d^2 x}{{dt}^2}\frac{dx}{dt} &= 0\\
+        \left(m \frac{d^2 y}{{dt}^2}\frac{dy}{dt} - mg \frac{dy}{dt}\right) &= 0\\
     \end{aligned}
 \end{equation}
 
@@ -52,8 +52,8 @@ and then
 
 \begin{equation}
     \begin{aligned}
-        \frac m2 \frac{d}{dt}\left(\left( \frac{dx}{dt} \right)^2\right) &= 0\\\\
-        \frac{d}{dt}\left(\frac m2 \left( \frac{dy}{dt} \right)^2 - mgy\right) &= 0\\\\
+        \frac m2 \frac{d}{dt}\left(\left( \frac{dx}{dt} \right)^2\right) &= 0\\
+        \frac{d}{dt}\left(\frac m2 \left( \frac{dy}{dt} \right)^2 - mgy\right) &= 0\\
     \end{aligned}
 \end{equation}
 
@@ -97,10 +97,10 @@ So we now consider the unchanging total energy, $E$.
 
 \begin{equation}
     \begin{aligned}
-        E &= \frac m2 v \cdot v - mgy\\\\
-        E &= \frac m2 v^2 - mgy\\\\
-        2mE + 2gy &= v^2\\\\
-        |v| &= \sqrt{2E/m + 2gy}\\\\
+        E &= \frac m2 v \cdot v - mgy\\
+        E &= \frac m2 v^2 - mgy\\
+        2mE + 2gy &= v^2\\
+        |v| &= \sqrt{2E/m + 2gy}\\
     \end{aligned}
 \end{equation}
 
@@ -113,8 +113,8 @@ With the constraint, this can be simplified to only depend on $dx$, where
 
 \begin{equation}
     \begin{aligned}
-        dr &= \sqrt{1 + \left( \frac {dy}{dx} \right)^2} dx \\\\
-        dr &= \sqrt{1 + f'^2} dx \\\\
+        dr &= \sqrt{1 + \left( \frac {dy}{dx} \right)^2} dx \\
+        dr &= \sqrt{1 + f'^2} dx \\
     \end{aligned}
 \end{equation}
 
@@ -122,8 +122,8 @@ So our time integral becomes
 
 \begin{equation}
     \begin{aligned}
-        T &= \int \frac{\sqrt{1 + f'^2}}{|v|} dx \\\\
-        T &= \int \frac{\sqrt{1 + f'^2}}{\sqrt{2E/m + 2gf}} dx \\\\
+        T &= \int \frac{\sqrt{1 + f'^2}}{|v|} dx \\
+        T &= \int \frac{\sqrt{1 + f'^2}}{\sqrt{2E/m + 2gf}} dx \\
     \end{aligned}
 \end{equation}
 
@@ -167,10 +167,10 @@ We can rewrite the equation
 
 <!-- \begin{equation} -->
 <!-- \begin{aligned} -->
-<!--         \frac{1}{f^2} &= C^2(1+f'^2) \\\\ -->
-<!--         \frac{1}{C^2 f^2} - 1 &= f'^2 \\\\ -->
-<!--         f' &= \sqrt{ \frac{1}{C^2 f^2} - 1 } \\\\ -->
-<!--         \frac{f'}{\sqrt{ \frac{1}{C^2 f^2} - 1}} &= 1 \\\\ -->
+<!--         \frac{1}{f^2} &= C^2(1+f'^2) \\ -->
+<!--         \frac{1}{C^2 f^2} - 1 &= f'^2 \\ -->
+<!--         f' &= \sqrt{ \frac{1}{C^2 f^2} - 1 } \\ -->
+<!--         \frac{f'}{\sqrt{ \frac{1}{C^2 f^2} - 1}} &= 1 \\ -->
 <!--     \end{aligned} -->
 <!-- \end{equation} -->
 
@@ -178,20 +178,20 @@ Using separation of variables, we can solve for $f$.
 
 \begin{equation}
     \begin{aligned}
-        \int df\frac{C}{\sqrt{\frac{1}{f}-C^2}} &= \int dx \\\\
-        \int df\frac{C}{\sqrt{\frac{1}{f}-C^2}} &= x + K \\\\
-        \int df C \sqrt{\frac{f}{1-fC^2}} &= x + K \\\\
-        &\text{set $f = (a u - b)/C^2$}\\\\
-        \int a du/C^2 C \sqrt{\frac{(a u - b)/C^2}{1-(a u - b)}} &= x + K \\\\
-        \int a du/C^2 \sqrt{\frac{a u - b}{1-a u + b}} &= x + K \\\\
-        &\text{set $b = -1/2$ and $a = 1/2$}\\\\
-        \int \frac{ du }{2C^2} \sqrt{\frac{1+u}{1-u}} &= x + K \\\\
-        \int \frac{ du }{2C^2} \sqrt{\frac{1+u}{1-u}} &= x + K \\\\
-        &\text{set $u = \cos \theta$}\\\\
-        \int \frac{ d\theta }{2C^2} (-\sin(\theta)\cot(\theta/2)) &= x + K \\\\
-        \int \frac{ d\theta }{2C^2} (-2\sin(\theta/2)\cos(\theta/2)\cot(\theta/2)) &= x + K \\\\
-        -\frac 1{C^2}\int  d\theta \sin^2(\theta/2) &= x + K \\\\
-        \frac 1{2C^2}( \sin(\theta) - \theta) &= x + K \\\\
+        \int df\frac{C}{\sqrt{\frac{1}{f}-C^2}} &= \int dx \\
+        \int df\frac{C}{\sqrt{\frac{1}{f}-C^2}} &= x + K \\
+        \int df C \sqrt{\frac{f}{1-fC^2}} &= x + K \\
+        &\text{set $f = (a u - b)/C^2$}\\
+        \int a du/C^2 C \sqrt{\frac{(a u - b)/C^2}{1-(a u - b)}} &= x + K \\
+        \int a du/C^2 \sqrt{\frac{a u - b}{1-a u + b}} &= x + K \\
+        &\text{set $b = -1/2$ and $a = 1/2$}\\
+        \int \frac{ du }{2C^2} \sqrt{\frac{1+u}{1-u}} &= x + K \\
+        \int \frac{ du }{2C^2} \sqrt{\frac{1+u}{1-u}} &= x + K \\
+        &\text{set $u = \cos \theta$}\\
+        \int \frac{ d\theta }{2C^2} (-\sin(\theta)\cot(\theta/2)) &= x + K \\
+        \int \frac{ d\theta }{2C^2} (-2\sin(\theta/2)\cos(\theta/2)\cot(\theta/2)) &= x + K \\
+        -\frac 1{C^2}\int  d\theta \sin^2(\theta/2) &= x + K \\
+        \frac 1{2C^2}( \sin(\theta) - \theta) &= x + K \\
     \end{aligned}
 \end{equation}
 
@@ -210,8 +210,8 @@ Also we can negate $\theta \rightarrow - \theta$ such that $x$ is increasing wit
 
 \begin{equation}
     \begin{aligned}
-        x &= \tilde C (\theta - \sin(\theta))\\\\
-        y &= \tilde C (1- \cos(\theta))\\\\
+        x &= \tilde C (\theta - \sin(\theta))\\
+        y &= \tilde C (1- \cos(\theta))\\
     \end{aligned}
 \end{equation}
 
@@ -257,9 +257,9 @@ It looks like $\frac{dz}{dx} = 0$ but recall that $y$ also depends on $x$ so we 
 
 \begin{equation}
     \begin{aligned}
-        dr &= \sqrt{1 + \frac{dz}{dy}\frac{dy}{dx} + \frac{dy}{dx}} dx \\\\
-        dr &= \sqrt{1 + k y \frac{dy}{dx} + \frac{dy}{dx}} dx \\\\
-        dr &= \sqrt{1 +  (k y + 1)y'} dx \\\\
+        dr &= \sqrt{1 + \frac{dz}{dy}\frac{dy}{dx} + \frac{dy}{dx}} dx \\
+        dr &= \sqrt{1 + k y \frac{dy}{dx} + \frac{dy}{dx}} dx \\
+        dr &= \sqrt{1 +  (k y + 1)y'} dx \\
     \end{aligned}
 \end{equation}
 
@@ -297,8 +297,8 @@ Our integral equation then becomes
 
 \begin{equation}
     \begin{aligned}
-        \int \frac{-k y - 1}{2} dy &= x + K\\\\
-        \frac 12 \left(-k \frac 12 y^2 - y \right) &= x + K\\\\
+        \int \frac{-k y - 1}{2} dy &= x + K\\
+        \frac 12 \left(-k \frac 12 y^2 - y \right) &= x + K\\
     \end{aligned}
 \end{equation}
 
@@ -314,8 +314,8 @@ So we have
 
 \begin{equation}
     \begin{aligned}
-        x &= \frac k4 (y_0^2 - y^2) + \frac 12 (y_0-y)\\\\
-        z &= \frac k2 y^2\\\\
+        x &= \frac k4 (y_0^2 - y^2) + \frac 12 (y_0-y)\\
+        z &= \frac k2 y^2\\
     \end{aligned}
 \end{equation}
 

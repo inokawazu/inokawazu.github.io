@@ -9,11 +9,9 @@
   {{ with $feed }}<link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
   <link rel="stylesheet" href="{{ (resources.Get "site.css" | minify | fingerprint).RelPermalink }}">
   <script src="{{ (resources.Get "site.js" | fingerprint).RelPermalink }}"></script>
-  {{ if .Params.math }}
+  {{ $noop := .WordCount }}
+  {{ if .Store.Get "hasMath" }}
   <link rel="stylesheet" href="{{ "vendor/katex/katex.min.css" | relURL }}">
-  <script defer src="{{ "vendor/katex/katex.min.js" | relURL }}"></script>
-  <script defer src="{{ "vendor/katex/contrib/auto-render.min.js" | relURL }}"></script>
-  <script defer src="{{ (resources.Get "math.js" | fingerprint).RelPermalink }}"></script>
   {{ end }}
 </head>
 <body class="{{ if not .IsPage }}listing{{ end }}">

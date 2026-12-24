@@ -73,7 +73,7 @@ Let's write down the Lagrangian.
 
 \begin{equation}
 \begin{aligned}
-    L = \int dt \sum_{n, m = -\infty}^{\infty} &\frac 12 \left(\dot\phi_{n,m}\right)^2 - \frac 1{2R} \left(\phi_{n+1,m} - \phi_{n,m}\right)^2 - \frac 1{2R} \left(\phi_{n,m+1} - \phi_{n,m}\right)^2\\\\
+    L = \int dt \sum_{n, m = -\infty}^{\infty} &\frac 12 \left(\dot\phi_{n,m}\right)^2 - \frac 1{2R} \left(\phi_{n+1,m} - \phi_{n,m}\right)^2 - \frac 1{2R} \left(\phi_{n,m+1} - \phi_{n,m}\right)^2\\
     &+ J \phi_{0, 0} - J \phi_{n', m'}
 \end{aligned}
 \end{equation}
@@ -117,9 +117,9 @@ Noting that
 
 \begin{equation}
 \begin{aligned}
-    \mathcal L \\{f(n - k)\\} &= \tilde f(\omega) e^{-i\omega k}\\\\
-    \mathcal L \\{\delta_{n, k}\\} &= e^{-i\omega k}\\\\
-    \mathcal L \\{\phi_{n, m}\\} &:= \tilde \phi(\omega, \nu) \\\\
+    \mathcal L \\{f(n - k)\\} &= \tilde f(\omega) e^{-i\omega k}\\
+    \mathcal L \\{\delta_{n, k}\\} &= e^{-i\omega k}\\
+    \mathcal L \\{\phi_{n, m}\\} &:= \tilde \phi(\omega, \nu) \\
 \end{aligned}
 \end{equation}
 

@@ -33,7 +33,7 @@ These eigenvalues are the proportional to the square of the eigenfreqencies.
 
 \begin{equation}
     \begin{cases}
-    \Delta u_n + \lambda_n u_n = 0 \\\\
+    \Delta u_n + \lambda_n u_n = 0 \\
     u_n|_{\partial D} = 0
     \end{cases}
 \end{equation}

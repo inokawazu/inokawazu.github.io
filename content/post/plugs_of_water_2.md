@@ -138,10 +138,10 @@ For example for $N=4$ we have
 
 \begin{equation}
 M^{-1} = \begin{pmatrix}
-\frac{1}{m_1} & -\frac{1}{m_1} & 0 & 0 \\\\
--\frac{1}{m_1} & \frac{1}{m_2}+\frac{1}{m_1} & -\frac{1}{m_2} & 0 \\\\
-0 & -\frac{1}{m_2} & \frac{1}{m_3}+\frac{1}{m_2} & -\frac{1}{m_3} \\\\
-0 & 0 & -\frac{1}{m_3} & \frac{1}{m_4}+\frac{1}{m_3} \\\\
+\frac{1}{m_1} & -\frac{1}{m_1} & 0 & 0 \\
+-\frac{1}{m_1} & \frac{1}{m_2}+\frac{1}{m_1} & -\frac{1}{m_2} & 0 \\
+0 & -\frac{1}{m_2} & \frac{1}{m_3}+\frac{1}{m_2} & -\frac{1}{m_3} \\
+0 & 0 & -\frac{1}{m_3} & \frac{1}{m_4}+\frac{1}{m_3} \\
 \end{pmatrix}
 \end{equation}
 

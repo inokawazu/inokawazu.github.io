@@ -33,13 +33,13 @@ You are said to pass a given test if the percent of answers that are correct is 
 ## Pure Guessing
 
 If you were to just purely guess, every question has a $1/N$ of being correct.
-For a weird test of $p=100\\%$ and $N=1$ and $M=4$, you odds by just guessing is $25\\%$.
+For a weird test of $p=100\%$ and $N=1$ and $M=4$, you odds by just guessing is $25\%$.
 This is not so bad for the lazy test taker but this kind of test is unrealistic[^lazy].
 
 Let's now make a cool $N=20$ questions.
 In this case, there is only one way to pass the test.
 This is because you must answer all the questions correctly.
-If you only guess, your chances of passing are $1/4^{ 20 } \approx 9.09\times10^{-11}\\%$.
+If you only guess, your chances of passing are $1/4^{ 20 } \approx 9.09\times10^{-11}\%$.
 This is 1 possibility out of all the outcomes which is $4^{20}$ since each question is independent.
 This is *almost guaranteed to fail*[^guaranteed].
 We can actually calculate the number of question max before pure guessing becomes *almost guaranteed to fail*.
@@ -53,7 +53,7 @@ $$
 
 ## A more realistic test
 
-We can take $p = 60\\%$ which is [the lowest D in the USA](https://en.wikipedia.org/wiki/Academic_grading_in_the_United_States#Grade_conversion).
+We can take $p = 60\%$ which is [the lowest D in the USA](https://en.wikipedia.org/wiki/Academic_grading_in_the_United_States#Grade_conversion).
 Intuitively, a student is expected to answer six out of ten questions correctly[^reduce] on average.
 
 For sake of simplicity, let's assume that the number of questions on the test is $N=3$ and number of questions is $M=5$.
@@ -71,10 +71,10 @@ After the third: $ooo$, $oxo$, $xoo$, $xxo$, $oox$, $oxx$, $xox$, $xxx$
 
 Remember the fraction of students that actually get correct answer is $1/5$. 
 So the number of $o$'s is weighted by $1/5$ which $x$'s are weighted by $1 - 1/5 = 4/5$.
-So $oox$ would be $(1/5)^2\times (4/5) = 4/5^3 = 3.2\\%$, the fraction of students who started, getting this particular test result.
+So $oox$ would be $(1/5)^2\times (4/5) = 4/5^3 = 3.2\%$, the fraction of students who started, getting this particular test result.
 We are interested in the outcomes that resulted in a pass.
 These are the cases where there are two or more $o$'s.
-We add fractions of students of these cases and we get the chance of passing as $(1/5)^3 + 3 (4/5)(1/5)^2=10.4\\%$.
+We add fractions of students of these cases and we get the chance of passing as $(1/5)^3 + 3 (4/5)(1/5)^2=10.4\%$.
 Not incredibly low odds, but I would not like these chances as a student.
 Worse yet for the instructor.
 Essetially they would have no way of knowing if around ten percent of their students are just lucky or not; the test does not provide exclude this option as being *almost guaranteed to fail*[^guaranteed].
@@ -177,6 +177,6 @@ println(N)
 ```
 
 [^1]: Maybe it is also common knowledge 😜. But, bear with me!
-[^guaranteed]: Most of the probabilities will not be exactly zero, but if you have more odds of winning the lottery we can say it's *almost guaranteed to fail*, that's about $~10^{-7}\\%$.
+[^guaranteed]: Most of the probabilities will not be exactly zero, but if you have more odds of winning the lottery we can say it's *almost guaranteed to fail*, that's about $~10^{-7}\%$.
 [^lazy]: but maybe a lazy TAs idea of homework
 [^reduce]: or three out of five 😉

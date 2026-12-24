@@ -153,7 +153,7 @@ In a sense, the usual unit transformation is in this same class of linear transf
 Thus, $A$ would be diagonal[^guess].
 For example, we could have $1 m + 2 s \equiv \langle 1, 2 \rangle = v$.
 A unit transformation could be represented as 
-$$A = \begin{bmatrix} 1 m/m & 1 m/s \\\\ 0 & 1 s/s \end{bmatrix}$$.
+$$A = \begin{bmatrix} 1 m/m & 1 m/s \\ 0 & 1 s/s \end{bmatrix}$$.
 The new quantity, in the new units, would be $Av = 3 m + 2 s$.
 The downside of these generalized units is that every vector is mappable to any other vector, so all units are essentially the same.
 This generalization could be useful if there are restrictions on which transformations are allowed, resulting in multiple disjoint sets of incommensurable units.
