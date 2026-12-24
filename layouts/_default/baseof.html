@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
   <link rel="canonical" href="{{ .Permalink }}">
-  {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
+  {{ $feed := or (.OutputFormats.Get "rss") (site.Home.OutputFormats.Get "rss") }}
+  {{ with $feed }}<link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
   <link rel="stylesheet" href="{{ (resources.Get "site.css" | minify | fingerprint).RelPermalink }}">
   <script src="{{ (resources.Get "site.js" | fingerprint).RelPermalink }}"></script>
   {{ if .Params.math }}
@@ -20,6 +21,7 @@
     <a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
     <button id="theme" type="button" aria-label="Switch color theme"><span class="moon">☾</span><span class="sun">☀</span></button>
     {{ with site.GetPage "/search" }}<a class="search-link" href="{{ .RelPermalink }}">Search</a>{{ end }}
+    <a class="rss-link" href="{{ (site.Home.OutputFormats.Get "rss").RelPermalink }}">RSS</a>
   </nav></header>
   <main>{{ block "main" . }}{{ end }}</main>
   <footer class="site-footer">© {{ now.Year }} <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a> · Powered by Hugo</footer>
