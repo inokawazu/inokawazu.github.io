@@ -11,7 +11,7 @@
     {{ end }}
   </div>
   <div class="buttons">
-    {{ range site.Params.profileMode.buttons }}<a href="{{ strings.TrimPrefix "/" .url | relURL }}">{{ .name }}</a>{{ end }}
+    {{ range site.Params.profileMode.buttons }}<a href="{{ if strings.HasPrefix .url "http" }}{{ .url }}{{ else }}{{ strings.TrimPrefix "/" .url | relURL }}{{ end }}">{{ .name }}</a>{{ end }}
   </div>
 </section>
 {{ end }}

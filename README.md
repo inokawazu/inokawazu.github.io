@@ -11,6 +11,8 @@ This blog builds with Hugo 0.172.1, the version used on GitHub Pages. A normal c
 
 Older single-file articles in `content/post/` still work. Keep shared downloads in `static/`; edit homepage text and links in `hugo.toml`. The site templates live in `layouts/`, with styles, scripts and profile icons in `assets/`. `public/` is generated output.
 
+The homepage CV and Publications buttons link to the latest [`brand-me-docs`](https://github.com/inokawazu/brand-me-docs) release assets, so the PDFs do not live in this repository.
+
 ## Credits
 
 Equations use locally hosted [KaTeX 0.16.9](https://github.com/KaTeX/KaTeX/releases/tag/v0.16.9); its distribution and license are in `static/vendor/katex/`. Profile icons include artwork from [Simple Icons](https://github.com/simple-icons/simple-icons) and the site's former [PaperMod](https://github.com/adityatelange/hugo-PaperMod) icon set.

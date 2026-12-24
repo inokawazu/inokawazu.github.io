@@ -44,11 +44,11 @@ url = "/post"
 
 [[params.profileMode.buttons]]
 name = "CV"
-url = "cv.pdf"
+url = "https://github.com/inokawazu/brand-me-docs/releases/latest/download/cv.pdf"
 
 [[params.profileMode.buttons]]
 name = "Publications"
-url = "publications.pdf"
+url = "https://github.com/inokawazu/brand-me-docs/releases/latest/download/publications.pdf"
 
 [[params.socialIcons]]
 name = "GitHub"
